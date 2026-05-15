@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:\\\\Users\\\\lemil\\\\Downloads\\\\lavauto\\\\\" 2>/dev/null || dir \"C:\\\\Users\\\\lemil\\\\Downloads\\\\lavauto\")"
+    ]
+  }
+}
